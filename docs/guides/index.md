@@ -11,6 +11,7 @@ The complete documentation for every operation lives on the [`scalegrid_operatio
 - [`clone_scalegrid_service_cluster`](./clone_scalegrid_service_cluster) — `POST /scalegridserviceclusters/clone`
 - [`create_backup`](./create_backup) — `POST /backupconfigurations/{backupConfigurationUid}/backups/run`
 - [`create_backup_locale`](./create_backup_locale) — `POST /backuplocales`
+- [`create_insight`](./create_insight) — `POST /scalegridserviceclusters/{scalegridServiceClusterUid}/insight`
 - [`create_restore`](./create_restore) — `POST /backups/restore`
 - [`create_role`](./create_role) — `POST /identity/organizations/roles`
 - [`create_scalegrid_cluster`](./create_scalegrid_cluster) — `POST /clusters`
@@ -53,6 +54,7 @@ The complete documentation for every operation lives on the [`scalegrid_operatio
 - [`get_organization_clusters`](./get_organization_clusters) — `POST /clusters/clusters/list`
 - [`get_permissions`](./get_permissions) — `POST /identity/roles/permissions/list`
 - [`get_primary_instance`](./get_primary_instance) — `GET /scalegridserviceclusters/{scalegridServiceClusterUid}/primary`
+- [`get_recommendation_list`](./get_recommendation_list) — `POST /scalegridserviceclusters/{scalegridServiceClusterUid}/insights/recommendations/list`
 - [`get_recommended_settings`](./get_recommended_settings) — `POST /scalegridserviceclusters/recommendation`
 - [`get_restore_list`](./get_restore_list) — `POST /backups/restores/list`
 - [`get_role`](./get_role) — `GET /identity/organizations/roles/{roleId}`
